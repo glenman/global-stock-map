@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 21:15:56",
+  "update_time": "2026-12-15 18:55:16",
   "indices": [
     {
       "id": "int_dji",
@@ -51,8 +51,8 @@
       "name": "恒生指数",
       "region": "香港",
       "area": "亚洲",
-      "value": 22388.17,
-      "change": 0.47,
+      "value": 22050.17,
+      "change": -0.92,
       "currency": "HKD"
     },
     {
@@ -60,8 +60,8 @@
       "name": "上证指数",
       "region": "中国",
       "area": "亚洲",
-      "value": 3632.585,
-      "change": 0.1,
+      "value": 3627.5643,
+      "change": -0.14,
       "currency": "CNY"
     },
     {
@@ -69,8 +69,8 @@
       "name": "深证成指",
       "region": "中国",
       "area": "亚洲",
-      "value": 10748.878,
-      "change": 0.6,
+      "value": 10771.868,
+      "change": 0.21,
       "currency": "CNY"
     },
     {
@@ -78,8 +78,8 @@
       "name": "沪深300",
       "region": "中国",
       "area": "亚洲",
-      "value": 3998.2548,
-      "change": 0.21,
+      "value": 3991.326,
+      "change": -0.17,
       "currency": "CNY"
     },
     {
@@ -87,8 +87,8 @@
       "name": "上证50",
       "region": "中国",
       "area": "亚洲",
-      "value": 2795.6726,
-      "change": -0.14,
+      "value": 2777.9197,
+      "change": -0.64,
       "currency": "CNY"
     },
     {
@@ -96,8 +96,8 @@
       "name": "创业板指",
       "region": "中国",
       "area": "亚洲",
-      "value": 2322.641,
-      "change": 0.25,
+      "value": 2329.159,
+      "change": 0.28,
       "currency": "CNY"
     }
   ],
