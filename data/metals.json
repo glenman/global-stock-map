@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-23 22:10:24",
+  "update_time": "2026-12-24 04:03:01",
   "metals": [
     {
       "id": "hf_XAU",
       "name": "伦敦金（现货黄金）",
       "region": "英国",
       "area": "贵金属",
-      "current": 3586.01,
+      "current": 3611.26,
       "prev_close": 3599.32,
       "high": 3613.59,
-      "low": 3574.91,
-      "change": -0.37,
+      "low": 3568.01,
+      "change": 0.33,
       "currency": "USD",
       "unit": "美元/盎司",
-      "trade_time": "2026-12-23 22:10:00",
+      "trade_time": "2026-12-24 04:02:00",
       "source": "sina"
     },
     {
@@ -21,14 +21,14 @@
       "name": "伦敦银（现货白银）",
       "region": "英国",
       "area": "贵金属",
-      "current": 40.92,
+      "current": 41.7,
       "prev_close": 41.55,
       "high": 41.79,
       "low": 40.69,
-      "change": -1.52,
+      "change": 0.36,
       "currency": "USD",
       "unit": "美元/盎司",
-      "trade_time": "2026-12-23 22:10:00",
+      "trade_time": "2026-12-24 04:02:00",
       "source": "sina"
     },
     {
@@ -36,14 +36,14 @@
       "name": "纽约黄金期货",
       "region": "美国",
       "area": "贵金属",
-      "current": 3598.97,
+      "current": 3626.48,
       "prev_close": 3607.3,
       "high": 3628.6,
-      "low": 3588.3,
-      "change": -0.23,
+      "low": 3581.6,
+      "change": 0.53,
       "currency": "USD",
       "unit": "美元/盎司",
-      "trade_time": "2026-12-23 22:10:24",
+      "trade_time": "2026-12-24 04:02:49",
       "source": "sina"
     },
     {
@@ -51,14 +51,14 @@
       "name": "纽约白银期货",
       "region": "美国",
       "area": "贵金属",
-      "current": 41.04,
+      "current": 41.91,
       "prev_close": 41.34,
       "high": 41.97,
       "low": 40.84,
-      "change": -0.75,
+      "change": 1.36,
       "currency": "USD",
       "unit": "美元/盎司",
-      "trade_time": "2026-12-23 22:10:22",
+      "trade_time": "2026-12-24 04:02:31",
       "source": "sina"
     }
   ]
