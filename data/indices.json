@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-28 15:40:11",
+  "update_time": "2026-12-29 02:27:24",
   "indices": [
     {
       "id": "int_dji",
@@ -52,7 +52,7 @@
       "region": "香港",
       "area": "亚洲",
       "value": 22653.63,
-      "change": -1.55,
+      "change": -1.38,
       "currency": "HKD"
     },
     {
